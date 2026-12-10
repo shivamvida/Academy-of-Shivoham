@@ -1,0 +1,444 @@
+@media(max-width:900px) {
+    .nav-wrap {
+        gap: 14px
+    }
+
+    .nav-links {
+        gap: 15px
+    }
+
+    .nav-actions .button-ghost {
+        display: none
+    }
+
+    .subject-grid {
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    .fees-grid {
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    .class-grid {
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    .benefit-strip {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 12px
+    }
+
+    .benefit-strip>div:nth-child(2) {
+        border-right: 0
+    }
+
+    .values-row {
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    .values-row>div:nth-child(3) {
+        border: 0
+    }
+
+    .hero {
+        min-height: 410px
+    }
+
+    .hero-copy {
+        max-width: 520px
+    }
+
+    .sunrise-art {
+        left: 40%;
+        opacity: .85
+    }
+}
+
+@media(max-width:640px) {
+    .wrap {
+        width: calc(100% - 32px)
+    }
+
+    .nav-wrap {
+        height: 66px;
+        width: calc(100% - 28px)
+    }
+
+    .brand {
+        font-size: 1rem;
+        gap: 7px
+    }
+
+    .brand-symbol {
+        width: 40px;
+        height: 38px
+    }
+
+    .nav-actions {
+        display: none
+    }
+
+    .menu-toggle {
+        display: block
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 66px;
+        left: 0;
+        right: 0;
+        padding: 15px 22px 22px;
+        background: #fffaf5;
+        box-shadow: 0 12px 20px #17233715;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px
+    }
+
+    .nav-links.open {
+        display: flex
+    }
+
+    .nav-links a {
+        padding: 10px 4px
+    }
+
+    .hero {
+        padding: 44px 22px 48px;
+        min-height: 500px;
+        align-items: flex-start;
+        background: linear-gradient(90deg, #fdf4e9 2%, #fdf4e9e8 62%, #fdf4e933), linear-gradient(180deg, #ffdfa3, #f5aa66 55%, #8992a1)
+    }
+
+    .hero-copy {
+        max-width: 100%
+    }
+
+    .hero h1 {
+        font-size: 3.2rem
+    }
+
+    .hero h2 {
+        font-size: 1.16rem
+    }
+
+    .hero p {
+        max-width: 320px;
+        font-size: .94rem
+    }
+
+    .sunrise-art {
+        inset: 40% 0 0 12%;
+        opacity: .8
+    }
+
+    .sun {
+        width: 150px;
+        height: 150px;
+        left: 50%;
+        top: 20px
+    }
+
+    .book-art {
+        left: 28%;
+        width: 180px
+    }
+
+    .actions .button {
+        padding: 11px 16px
+    }
+
+    .benefit-strip {
+        width: calc(100% - 28px);
+        grid-template-columns: 1fr 1fr;
+        padding: 14px 6px;
+        margin-top: -23px
+    }
+
+    .benefit-strip>div {
+        grid-template-columns: 30px auto;
+        padding: 4px 8px;
+        column-gap: 5px
+    }
+
+    .benefit-strip i {
+        font-size: 1.5rem
+    }
+
+    .benefit-strip b {
+        font-size: .82rem
+    }
+
+    .benefit-strip small {
+        font-size: .65rem
+    }
+
+    .section {
+        padding-block: 35px
+    }
+
+    .section-title {
+        gap: 10px;
+        margin-bottom: 19px
+    }
+
+    .section-title>span {
+        width: 25px
+    }
+
+    .subject-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 9px
+    }
+
+    .subject {
+        min-height: 145px;
+        padding: 17px 10px
+    }
+
+    .subject p {
+        font-size: .75rem
+    }
+
+    .values-row {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .values-row>div:nth-child(odd) {
+        border-right: 1px solid var(--line)
+    }
+
+    .values-row>div:nth-child(even) {
+        border: 0
+    }
+
+    .admission-banner {
+        width: calc(100% - 24px);
+        padding: 30px 16px;
+        margin-bottom: 24px
+    }
+
+    .page-hero {
+        min-height: 335px;
+        background: linear-gradient(90deg, #fdf4e9 4%, #fdf4e9df 70%, #fdf4e933), linear-gradient(180deg, #ffd990, #f39a55 60%, #8e8190)
+    }
+
+    .page-hero .wrap {
+        padding-top: 14px;
+        padding-bottom: 32px
+    }
+
+    .breadcrumbs {
+        margin-bottom: 28px
+    }
+
+    .page-hero-copy {
+        max-width: 100%
+    }
+
+    .page-hero-copy h1 {
+        font-size: 3rem
+    }
+
+    .page-hero-copy p {
+        font-size: .95rem;
+        max-width: 370px
+    }
+
+    .class-grid,
+    .fees-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px
+    }
+
+    .class-card {
+        min-height: 158px;
+        padding: 15px 8px
+    }
+
+    .class-card h3 {
+        font-size: 1.2rem
+    }
+
+    .fee-card {
+        padding: 19px 10px
+    }
+
+    .fee-card .range {
+        font-size: 1.1rem
+    }
+
+    .fee-card .button {
+        font-size: .78rem;
+        padding: 9px
+    }
+
+    .story-section,
+    .teacher-section {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding-block: 38px
+    }
+
+    .story-section .image-slot {
+        min-height: 215px;
+        grid-row: 1
+    }
+
+    .teacher-photo {
+        min-height: 310px
+    }
+
+    .teacher-section {
+        padding-top: 10px
+    }
+
+    .mission-grid {
+        grid-template-columns: 1fr
+    }
+
+    .timeline {
+        grid-template-columns: 1fr;
+        text-align: left;
+        gap: 0;
+        padding-left: 14px
+    }
+
+    .timeline:before {
+        left: 36px;
+        top: 20px;
+        bottom: 26px;
+        width: 2px;
+        height: auto;
+        right: auto
+    }
+
+    .timeline>div {
+        display: grid;
+        grid-template-columns: 46px 1fr;
+        column-gap: 14px;
+        padding: 0 0 18px
+    }
+
+    .timeline i {
+        grid-row: span 2;
+        margin: 0
+    }
+
+    .timeline h3 {
+        align-self: end
+    }
+
+    .timeline p {
+        margin: 2px 0
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .gallery-item {
+        min-height: 160px;
+        padding: 12px
+    }
+
+    .more-photos {
+        min-height: 130px;
+        grid-column: span 2
+    }
+
+    .video-grid {
+        grid-template-columns: 1fr
+    }
+
+    .contact-layout,
+    .contact-lower {
+        grid-template-columns: 1fr;
+        gap: 20px
+    }
+
+    .contact-methods article {
+        grid-template-columns: 42px 1fr;
+        gap: 10px;
+        padding: 13px
+    }
+
+    .contact-methods article>a,
+    .contact-methods article>span {
+        grid-column: 2
+    }
+
+    .enquiry-form {
+        padding: 20px
+    }
+
+    .enquiry-form h2 {
+        margin: -20px -20px 16px
+    }
+
+    .footer-inner {
+        width: calc(100% - 36px);
+        grid-template-columns: 1fr 1fr;
+        gap: 24px 18px
+    }
+
+    .footer-inner>div:first-child {
+        grid-column: span 2
+    }
+
+    .copyright {
+        width: calc(100% - 36px)
+    }
+
+    .fees-benefits {
+        margin-top: 4px
+    }
+}
+
+@media(max-width:370px) {
+    .brand {
+        font-size: .9rem
+    }
+
+    .hero h1 {
+        font-size: 2.8rem
+    }
+
+    .class-grid,
+    .fees-grid {
+        grid-template-columns: 1fr
+    }
+
+    .class-card {
+        min-height: 146px
+    }
+
+    .benefit-strip>div {
+        padding-inline: 5px
+    }
+}
+
+/* The mobile menu opens and closes with a native checkbox; no script is needed. */
+.menu-check {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none
+}
+
+#menu-check:checked~.nav-links {
+    display: flex
+}
+
+#menu-check:focus-visible~.menu-toggle {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px
+}
+
+@media(min-width:641px) {
+    .menu-check {
+        display: none
+    }
+}

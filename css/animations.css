@@ -1,0 +1,39 @@
+﻿.reveal {
+    opacity: 1;
+    transform: none
+}
+
+.subject,
+.class-card,
+.button,
+.image-slot {
+    transition: transform .2s ease, box-shadow .2s ease
+}
+
+.image-slot:hover {
+    box-shadow: 0 10px 25px #49301b18
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+
+    *,
+    *:before,
+    *:after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important
+    }
+}
+.floating-classroom-animation{position:fixed;right:22px;bottom:22px;z-index:25;width:clamp(120px,14vw,176px);aspect-ratio:1;margin:0;overflow:hidden;border:3px solid #fff;border-radius:18px;background:#243728;box-shadow:0 10px 30px #17233735;animation:classroom-pop-in .7s cubic-bezier(.2,.75,.25,1) both}.floating-classroom-animation img{display:block;width:100%;height:100%;object-fit:cover}.floating-classroom-animation:hover{transform:translateY(-4px);box-shadow:0 14px 36px #17233745}@keyframes classroom-pop-in{from{opacity:0;transform:translate3d(18px,14px,0) scale(.92)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}@media(max-width:640px){.floating-classroom-animation{right:12px;bottom:14px;width:112px;border-width:2px;border-radius:14px}}@media(prefers-reduced-motion:reduce){.floating-classroom-animation{animation:none}}
+
+
+
+
+.floating-animation-dismiss{position:absolute;z-index:-1;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.floating-animation-dismiss:checked+.floating-classroom-animation{display:none}.floating-animation-close{position:absolute;top:6px;right:6px;z-index:2;display:grid;width:28px;height:28px;place-items:center;border:1px solid #ffffffb8;border-radius:50%;background:#172337d9;cursor:pointer;transition:transform .18s ease,background .18s ease}.floating-animation-close:hover{transform:scale(1.08);background:#e85b0b}.floating-animation-close img{display:block;width:15px;height:15px}.floating-animation-dismiss:focus-visible+.floating-classroom-animation .floating-animation-close{outline:3px solid var(--gold);outline-offset:2px}
+
+
+.floating-animation-close{opacity:0;pointer-events:none;transform:scale(.82)}.floating-classroom-animation:hover .floating-animation-close,.floating-animation-dismiss:focus-visible+.floating-classroom-animation .floating-animation-close{opacity:1;pointer-events:auto;transform:scale(1)}@media(hover:none){.floating-animation-close{opacity:1;pointer-events:auto;transform:scale(1)}}
+
