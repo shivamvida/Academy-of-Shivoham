@@ -8,5 +8,6 @@ Supplied image files used by the website:
 - `images/classroom/classroom-1.jpeg` — classroom photo
 - `images/students/student-group-1.jpeg` — student group photo
 - `images/teachers/teacher.png` — teacher portrait
+- `videos/studentVideo.mp4` — looping student video in the About page video gallery
 
 The original photos are preserved and referenced locally by the HTML and CSS.
